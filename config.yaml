@@ -1,0 +1,4 @@
+stormevents_data:
+  path: data
+  file: StormEvents_details-ftp_v1.0_d1950_c20250520.csv
+  limit: 30
